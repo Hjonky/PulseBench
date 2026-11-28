@@ -2,10 +2,10 @@
   "version": 1,
   "author": "Hjonky",
   "editor": "wokwi",
-  "parts": [ { "id": "pico", "type": "wokwi-pi-pico" } ],
+  "parts": [ { "id": "pico", "type": "wokwi-pi-pico" }, { "id": "clock", "type": "wokwi-clock-generator", "attrs": { "frequency": "2" } } ],
   "connections": [
     ["pico:GP0", "$serialMonitor:RX", ""],
     ["pico:GP1", "$serialMonitor:TX", ""],
-    ["pico:GP2", "pico:GP3", "green", []]
+    ["clock:CLK", "pico:GP3", "green", []]
   ]
 }
