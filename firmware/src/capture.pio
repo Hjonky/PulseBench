@@ -1,0 +1,6 @@
+.program capture
+.wrap_target
+    pull block
+    in pins, 1
+    push block
+.wrap
